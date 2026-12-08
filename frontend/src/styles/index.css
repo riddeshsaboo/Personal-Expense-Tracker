@@ -1,0 +1,18 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.color-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.floating-alert {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1080;
+  min-width: 260px;
+}
